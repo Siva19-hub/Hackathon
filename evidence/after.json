@@ -1,0 +1,82 @@
+{
+  "source": "local-fixture",
+  "feature": "report_interval_s",
+  "status": "PASS",
+  "planned": 6,
+  "checked": 6,
+  "passed": 6,
+  "mismatches": 0,
+  "profiles": [
+    {
+      "id": "standard-19",
+      "traits": {
+        "ring": "standard",
+        "battery_pct": 19
+      },
+      "expected_seconds": 60,
+      "observed_seconds": 60,
+      "pass": true,
+      "matched_fixture_rule": "low-battery"
+    },
+    {
+      "id": "standard-20",
+      "traits": {
+        "ring": "standard",
+        "battery_pct": 20
+      },
+      "expected_seconds": 60,
+      "observed_seconds": 60,
+      "pass": true,
+      "matched_fixture_rule": "low-battery"
+    },
+    {
+      "id": "standard-21",
+      "traits": {
+        "ring": "standard",
+        "battery_pct": 21
+      },
+      "expected_seconds": 60,
+      "observed_seconds": 60,
+      "pass": true,
+      "matched_fixture_rule": "default"
+    },
+    {
+      "id": "pilot-19",
+      "traits": {
+        "ring": "pilot",
+        "battery_pct": 19
+      },
+      "expected_seconds": 60,
+      "observed_seconds": 60,
+      "pass": true,
+      "matched_fixture_rule": "low-battery"
+    },
+    {
+      "id": "pilot-20",
+      "traits": {
+        "ring": "pilot",
+        "battery_pct": 20
+      },
+      "expected_seconds": 60,
+      "observed_seconds": 60,
+      "pass": true,
+      "matched_fixture_rule": "low-battery"
+    },
+    {
+      "id": "pilot-21",
+      "traits": {
+        "ring": "pilot",
+        "battery_pct": 21
+      },
+      "expected_seconds": 5,
+      "observed_seconds": 5,
+      "pass": true,
+      "matched_fixture_rule": "pilot"
+    }
+  ],
+  "errors": [],
+  "fixture_order": [
+    "low-battery",
+    "pilot"
+  ]
+}

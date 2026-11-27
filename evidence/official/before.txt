@@ -1,0 +1,6 @@
+flagsmith version v2.0.0 | flagsmith-flag-engine 11.1.2 | localhost
+BEFORE | rule order: pilot > low-battery
+MISMATCH | flagsmith-cli | report_interval_s
+4/6 passed | 6 checked | 2 mismatches
+pilot-19: expected 60s, observed 5s (720 vs 60 reports/hour)
+pilot-20: expected 60s, observed 5s (720 vs 60 reports/hour)

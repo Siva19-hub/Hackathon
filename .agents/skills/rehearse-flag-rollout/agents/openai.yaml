@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sensor Rollout Check"
+  short_description: "Check rollout rules on a small set of devices"
+  default_prompt: "Use $rehearse-flag-rollout to check which sensor profiles get the wrong reporting interval and verify a fix."

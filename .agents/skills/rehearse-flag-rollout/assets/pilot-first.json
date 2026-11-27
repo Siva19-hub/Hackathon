@@ -1,0 +1,20 @@
+{
+  "feature": "report_interval_s",
+  "default_seconds": 60,
+  "segments": [
+    {
+      "name": "pilot",
+      "trait": "ring",
+      "operator": "eq",
+      "value": "pilot",
+      "seconds": 5
+    },
+    {
+      "name": "low-battery",
+      "trait": "battery_pct",
+      "operator": "lte",
+      "value": 20,
+      "seconds": 60
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "source": "flagsmith-cli",
+  "feature": "report_interval_s",
+  "status": "PASS",
+  "planned": 6,
+  "checked": 6,
+  "passed": 6,
+  "mismatches": 0,
+  "profiles": [
+    {
+      "id": "standard-19",
+      "traits": {
+        "ring": "standard",
+        "battery_pct": 19
+      },
+      "expected_seconds": 60,
+      "observed_seconds": 60,
+      "pass": true,
+      "evaluation_reason": "TARGETING_MATCH; segment=low-battery"
+    },
+    {
+      "id": "standard-20",
+      "traits": {
+        "ring": "standard",
+        "battery_pct": 20
+      },
+      "expected_seconds": 60,
+      "observed_seconds": 60,
+      "pass": true,
+      "evaluation_reason": "TARGETING_MATCH; segment=low-battery"
+    },
+    {
+      "id": "standard-21",
+      "traits": {
+        "ring": "standard",
+        "battery_pct": 21
+      },
+      "expected_seconds": 60,
+      "observed_seconds": 60,
+      "pass": true,
+      "evaluation_reason": "DEFAULT"
+    },
+    {
+      "id": "pilot-19",
+      "traits": {
+        "ring": "pilot",
+        "battery_pct": 19
+      },
+      "expected_seconds": 60,
+      "observed_seconds": 60,
+      "pass": true,
+      "evaluation_reason": "TARGETING_MATCH; segment=low-battery"
+    },
+    {
+      "id": "pilot-20",
+      "traits": {
+        "ring": "pilot",
+        "battery_pct": 20
+      },
+      "expected_seconds": 60,
+      "observed_seconds": 60,
+      "pass": true,
+      "evaluation_reason": "TARGETING_MATCH; segment=low-battery"
+    },
+    {
+      "id": "pilot-21",
+      "traits": {
+        "ring": "pilot",
+        "battery_pct": 21
+      },
+      "expected_seconds": 5,
+      "observed_seconds": 5,
+      "pass": true,
+      "evaluation_reason": "TARGETING_MATCH; segment=pilot"
+    }
+  ],
+  "errors": [],
+  "backend": {
+    "data": "synthetic sensor configuration",
+    "endpoint": "loopback",
+    "evaluator": "flagsmith-flag-engine 11.1.2",
+    "client": "flagsmith version v2.0.0",
+    "segment_order": [
+      "low-battery",
+      "pilot"
+    ]
+  }
+}

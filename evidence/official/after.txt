@@ -1,0 +1,4 @@
+flagsmith version v2.0.0 | flagsmith-flag-engine 11.1.2 | localhost
+AFTER | rule order: low-battery > pilot
+PASS | flagsmith-cli | report_interval_s
+6/6 passed | 6 checked | 0 mismatches

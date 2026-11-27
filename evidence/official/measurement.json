@@ -1,0 +1,25 @@
+{
+  "tokenizer": "o200k_base, measured using tiktoken 0.14.0",
+  "scope": "Exact token counts for the saved tool outputs and the static skill text. Model reasoning, system messages and total session usage are outside this measurement.",
+  "files": {
+    "before.txt": {
+      "tokens": 104,
+      "sha256": "949bf36881bf50672738113fac1bc37cff2fb54fab06c5c5ff4fd3a39a36dea5"
+    },
+    "after.txt": {
+      "tokens": 60,
+      "sha256": "d4da39efa1dfb8ed07fc3eae0bb549c0774abc8bfaa5c3a3aa0f106fd105b58a"
+    },
+    "before.json": {
+      "tokens": 577,
+      "sha256": "ae4a155789b6088ce87647bebfda1853e69cc0255f28266731113bc39ee30996"
+    },
+    "after.json": {
+      "tokens": 579,
+      "sha256": "f9178c8ca84e48c99754100228a1b5aa47014b6c2982e6eed8003553e3788f90"
+    }
+  },
+  "console_tokens": 164,
+  "full_receipt_tokens": 1156,
+  "skill_instructions_tokens": 461
+}

@@ -1,0 +1,54 @@
+{
+  "feature": "report_interval_s",
+  "policy": "All standard sensors report every 60 seconds. Pilots report every 5 seconds only above 20% battery. At 20% or below, every device reports every 60 seconds.",
+  "cases": [
+    {
+      "id": "standard-19",
+      "traits": {
+        "ring": "standard",
+        "battery_pct": 19
+      },
+      "expected_seconds": 60
+    },
+    {
+      "id": "standard-20",
+      "traits": {
+        "ring": "standard",
+        "battery_pct": 20
+      },
+      "expected_seconds": 60
+    },
+    {
+      "id": "standard-21",
+      "traits": {
+        "ring": "standard",
+        "battery_pct": 21
+      },
+      "expected_seconds": 60
+    },
+    {
+      "id": "pilot-19",
+      "traits": {
+        "ring": "pilot",
+        "battery_pct": 19
+      },
+      "expected_seconds": 60
+    },
+    {
+      "id": "pilot-20",
+      "traits": {
+        "ring": "pilot",
+        "battery_pct": 20
+      },
+      "expected_seconds": 60
+    },
+    {
+      "id": "pilot-21",
+      "traits": {
+        "ring": "pilot",
+        "battery_pct": 21
+      },
+      "expected_seconds": 5
+    }
+  ]
+}
